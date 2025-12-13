@@ -1,0 +1,35 @@
+PODS:
+  - IronSourceAdQualitySDK (9.1.1)
+  - IronSourceSDK (9.2.0.0):
+    - IronSourceSDK/AdQuality (= 9.2.0.0)
+    - IronSourceSDK/Ads (= 9.2.0.0)
+  - IronSourceSDK/AdQuality (9.2.0.0):
+    - IronSourceAdQualitySDK (~> 9.1.1)
+  - IronSourceSDK/Ads (9.2.0.0)
+  - IronSourceUnityAdsAdapter (5.4.0.0):
+    - IronSourceSDK/Ads (~> 9.0)
+    - UnityAds (= 4.16.5)
+  - UnityAds (4.16.5)
+
+DEPENDENCIES:
+  - IronSourceSDK (= 9.2.0.0)
+  - IronSourceUnityAdsAdapter (= 5.4.0.0)
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs:
+    - IronSourceAdQualitySDK
+    - IronSourceSDK
+    - IronSourceUnityAdsAdapter
+    - UnityAds
+  trunk:
+    - IronSourceSDK
+
+SPEC CHECKSUMS:
+  IronSourceAdQualitySDK: 56314ade811a5226f76dfd377bc09aca0d6610c0
+  IronSourceSDK: 66e1483cd62fb63162a965651f6f41c6b91664db
+  IronSourceUnityAdsAdapter: 685ef8fd98f3ca1b00074d890091b01d5ed627ff
+  UnityAds: 8b9e0ecf7c4aa7334d15f81efb58db279e28f502
+
+PODFILE CHECKSUM: af081aeadb0b64e1f2ba17e1415e4f507dcd47d0
+
+COCOAPODS: 1.16.2
