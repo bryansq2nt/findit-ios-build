@@ -1,0 +1,20 @@
+# ===============================
+# Unity iOS generated (BIG files)
+# ===============================
+Data/
+Libraries/
+Il2CppOutputProject/
+
+# ===============================
+# CocoaPods
+# ===============================
+Pods/
+
+# ===============================
+# Xcode
+# ===============================
+DerivedData/
+build/
+*.xcuserdata/
+*.xcuserstate
+
